@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    background: #f4f7fc;
+    color: #1e293b;
+}
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #14213d;
+    color: white;
+    padding: 30px 20px;
+}
+
+.sidebar h2 {
+    font-size: 25px;
+}
+
+.tagline {
+    color: #b8c7e0;
+    margin: 8px 0 40px;
+}
+
+nav a {
+    display: block;
+    text-decoration: none;
+    color: #dbe5f5;
+    padding: 14px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+nav a:hover,
+nav a.active {
+    background: #2563eb;
+    color: white;
+}
+
+.main-content {
+    flex: 1;
+    padding: 40px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #64748b;
+}
+
+.memory-card {
+    background: #e8f0ff;
+    padding: 25px;
+    margin: 30px 0;
+    border-radius: 12px;
+    border-left: 5px solid #2563eb;
+}
+
+.memory-card h2 {
+    margin-bottom: 12px;
+}
+
+.memory-card p {
+    margin-bottom: 15px;
+}
+
+.memory-card span {
+    color: #166534;
+    font-weight: bold;
+}
+
+.search-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.search-section input {
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.history-section h2 {
+    margin-bottom: 20px;
+}
+
+.conversation {
+    background: white;
+    padding: 22px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.details h3 {
+    margin-bottom: 8px;
+}
+
+.details p {
+    color: #475569;
+    margin-bottom: 8px;
+}
+
+.details small {
+    color: #64748b;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.status {
+    background: #dcfce7;
+    color: #166534;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+footer {
+    margin-top: 50px;
+    text-align: center;
+    color: #64748b;
+}
+
+@media (max-width: 800px) {
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .conversation {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .actions {
+        flex-wrap: wrap;
+    }
+}
